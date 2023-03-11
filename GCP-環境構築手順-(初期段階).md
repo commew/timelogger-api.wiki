@@ -73,9 +73,9 @@ docker push ${IMAGE_URL}:init
   - [Set up gcloud Cloud SDK environment · Actions · GitHub Marketplace](https://github.com/marketplace/actions/set-up-gcloud-cloud-sdk-environment)
 
 - 手順
-  - 以下を参考にして Workload Identity 連携の設定を行う
+  - 以下を参考にして Workload Identity 連携の設定を行う (非常に重要な手順がここだと思われる)
     - [#setting-up-workload-identity-federation](https://github.com/marketplace/actions/authenticate-to-google-cloud#setting-up-workload-identity-federation)
   - Artifact Registry へのプッシュは以下の記述がそのまま使える
     - [#authenticating-to-container-registry-and-artifact-registry](https://github.com/marketplace/actions/authenticate-to-google-cloud#authenticating-to-container-registry-and-artifact-registry)
-  - Cloud Run のデプロイは以下を参考に試してみているが、今はまだうまくデプロイができていない
+  - Cloud Run のデプロイは以下を参考に試してみているが、今はまだうまくデプロイができていない (Workload Identity にこだわって設定していたが、うまくいかなかった)
     - [Deploy to Cloud Run · Actions · GitHub Marketplace](https://github.com/marketplace/actions/deploy-to-cloud-run)

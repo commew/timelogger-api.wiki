@@ -33,7 +33,7 @@ EXPOSE 80
 
 ## 現状の進捗 (2023-03-11)
 
-現状では github actions を使用したデプロイ自動化にて Artifact Registry へのプッシュまでは成功しているが、　　
+現状では github actions を使用したデプロイ自動化にて Artifact Registry へのプッシュまでは成功しているが、  
 Cloud Run のデプロイにて Permissino 周りのエラーでまだ成功していない。  
 
 試して貰える場合は、こちらの wiki を参照。
